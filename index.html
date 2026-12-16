@@ -125,13 +125,7 @@ svg.i{width:.86em;height:.86em;fill:none;stroke-width:6;stroke-linecap:round;str
 .wide .str{grid-template-columns:760px 1fr;width:68%}
 .str p{color:var(--ink)}
 
-table{border-collapse:collapse;left:6%;width:88%}
-th,td{border-bottom:3px solid var(--line);height:176px;text-align:center}
-thead th{height:110px;font-size:var(--t);font-weight:750}
-tbody th{text-align:left;font-size:calc(var(--h3)*.82);font-weight:750;letter-spacing:-.02em;line-height:1.08}
-tbody th small{display:block;font-size:calc(var(--t)*.86);font-weight:500;color:var(--mut);letter-spacing:0;margin-top:6px}
-td{width:19%;font-size:120px}
-.wide tbody th{font-size:calc(var(--h3)*.92)}.wide tbody th small{display:inline;margin-left:.9em}
+.fact{display:flex;align-items:baseline;gap:60px}.wide .fact .n{font-size:330px}
 
 .lab{width:21%;margin-left:-10.5%;text-align:center;font-size:44px;line-height:1.08;font-weight:700;color:var(--ink)}
 .wide .lab{font-size:68px}
@@ -295,14 +289,12 @@ td{width:19%;font-size:120px}
 <section class="sl" data-s="rules">
 <p class="abs l a ap" style="top:46px">Интересный факт</p>
 <h2 class="abs l a" style="top:150px;font-size:calc(var(--h)*.88);--d:1">Имя «Алиса» выбрали не&nbsp;случайно</h2>
-<table class="abs a" style="top:300px;--d:2">
-<thead><tr><th></th><th class="vi">Алиса</th><th class="ap">Комуз</th></tr></thead>
-<tbody>
-<tr><th>Взрывной звук<small>слышно даже в&nbsp;шуме</small></th><td><svg class="i x" role="img" aria-label="нет"><use href="#no"/></svg></td><td><svg class="i v" role="img" aria-label="да"><use href="#ok"/></svg></td></tr>
-<tr><th>Нет буквы «р»<small>скажет и&nbsp;ребёнок</small></th><td><svg class="i v" role="img" aria-label="да"><use href="#ok"/></svg></td><td><svg class="i v" role="img" aria-label="да"><use href="#ok"/></svg></td></tr>
-<tr><th>Редкое имя<small>меньше ложных включений</small></th><td><svg class="i x" role="img" aria-label="нет"><use href="#no"/></svg></td><td><svg class="i v" role="img" aria-label="да"><use href="#ok"/></svg></td></tr>
-</tbody></table>
-<p class="abs l a src" style="top:1000px;--d:4">Яндекс на vc.ru, 2017; Sensory, 2026; ЗАГС Москвы: Алиса в&nbsp;топ-10 имён 2025</p>
+<div class="abs l a fact" style="top:330px;--d:2"><span class="n ap">1000</span><p class="big">имён перебрал Яндекс</p></div>
+<div class="abs cases" style="top:680px;grid-template-columns:1fr 1fr">
+<div class="a" style="--cc:#b79dff;--d:4"><h3 class="vi">Победила «Алиса»</h3><p>её&nbsp;слышно, даже когда играет музыка</p></div>
+<div class="a" style="--cc:#ffab6b;--d:6"><h3 class="ap">«Комуз» выбрали так&nbsp;же</h3><p>его тоже слышно сквозь музыку</p></div>
+</div>
+<p class="abs l a src" style="top:1000px;--d:7">Яндекс на vc.ru, 2017</p>
 </section>
 
 <section class="sl" data-s="inside">
