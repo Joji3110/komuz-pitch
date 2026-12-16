@@ -152,6 +152,15 @@ svg.i{width:.86em;height:.86em;fill:none;stroke-width:6;stroke-linecap:round;str
 .dot{width:60px;height:60px;border-radius:50%;margin:0 0 56px;background:var(--bg);border:8px solid var(--dc);box-shadow:0 0 60px var(--dc)}
 .dot.full{background:var(--dc)}
 .three h3{margin-top:14px;font-size:calc(var(--h3)*.94)}
+.sub{list-style:none;margin-top:22px}
+.sub li{position:relative;padding-left:1.1em;font-size:calc(var(--t)*.62);line-height:1.3;color:var(--mut);font-weight:500}
+.sub li::before{content:"";position:absolute;left:0;top:.5em;width:.4em;height:.4em;border-radius:50%;background:var(--dc)}
+.tag{display:inline-block;vertical-align:.2em;margin-left:.5em;padding:.15em .7em;border:3px solid currentColor;border-radius:99px;font-size:.5em;font-weight:700}
+/* «мы здесь»: точка пульсирует, линия прогресса тянется к пилоту */
+.on .dot.full{animation:here 2s 1s infinite}
+@keyframes here{0%{box-shadow:0 0 0 0 rgba(87,230,211,.7),0 0 60px var(--dc)}80%,100%{box-shadow:0 0 0 46px rgba(87,230,211,0),0 0 60px var(--dc)}}
+.prog{left:calc(6% + 30px);width:30.67%;height:8px;border-radius:4px;background:linear-gradient(90deg,#57e6d3,#ffab6b);box-shadow:0 0 24px rgba(87,230,211,.6);transform:scaleX(0);transform-origin:0 50%}
+.on .prog{transform:none;transition:transform 1.6s var(--e) 1s}
 
 [data-s=ask] .n{font-size:260px}.wide [data-s=ask] .n{font-size:400px}
 
@@ -194,7 +203,7 @@ svg.i{width:.86em;height:.86em;fill:none;stroke-width:6;stroke-linecap:round;str
 .on .glitch::after{color:#57e6d3;animation:gl2 .8s steps(1) 1.55s 3}
 @keyframes gl1{0%{opacity:.9;clip-path:inset(8% 0 70% 0);transform:translate(-16px)}25%{clip-path:inset(55% 0 22% 0);transform:translate(14px)}50%{clip-path:inset(30% 0 48% 0);transform:translate(-10px)}75%{clip-path:inset(80% 0 4% 0);transform:translate(12px)}100%{opacity:0}}
 @keyframes gl2{0%{opacity:.9;clip-path:inset(62% 0 14% 0);transform:translate(16px)}25%{clip-path:inset(12% 0 66% 0);transform:translate(-12px)}50%{clip-path:inset(40% 0 38% 0);transform:translate(10px)}75%{clip-path:inset(4% 0 84% 0);transform:translate(-14px)}100%{opacity:0}}
-@media (prefers-reduced-motion:reduce){.a,.on .a,.day i,.on .day i,.sl,.sl.on,.b{transition:none}.w,.on .w{opacity:1;filter:none;transform:none;animation:none}#sweep,.kg{display:none}}
+@media (prefers-reduced-motion:reduce){.prog,.on .prog{transition:none;transform:none}.on .dot.full{animation:none}.a,.on .a,.day i,.on .day i,.sl,.sl.on,.b{transition:none}.w,.on .w{opacity:1;filter:none;transform:none;animation:none}#sweep,.kg{display:none}}
 </style>
 </head>
 <body>
@@ -367,10 +376,11 @@ svg.i{width:.86em;height:.86em;fill:none;stroke-width:6;stroke-linecap:round;str
 
 <section class="sl" data-s="plan">
 <h2 class="abs l a" style="top:110px">План</h2>
-<div class="abs three" style="top:510px">
-<div class="a" style="--d:1"><div class="dot full" style="--dc:#57e6d3"></div><p class="te">Сейчас</p><h3>Колонка работает</h3></div>
-<div class="a" style="--d:4"><div class="dot" style="--dc:#ffab6b"></div><p class="ap">Дальше</p><h3>Пилот в&nbsp;клинике</h3></div>
-<div class="a" style="--d:7"><div class="dot" style="--dc:#ffd27a"></div><p style="color:#ffd27a">Потом</p><h3>Запуск продаж и&nbsp;партнёры</h3></div>
+<div class="abs prog" style="top:396px"></div>
+<div class="abs three" style="top:370px">
+<div class="a" style="--d:1;--dc:#57e6d3"><div class="dot full"></div><p class="te">Сейчас</p><h3>Колонка работает</h3><ul class="sub"><li>кыргызский и&nbsp;русский</li><li>3&nbsp;кейса: врач, аналитика, официант</li></ul></div>
+<div class="a" style="--d:4;--dc:#ffab6b"><div class="dot"></div><p class="ap">Дальше</p><h3>Пилот в&nbsp;клинике</h3><ul class="sub"><li>анамнез на&nbsp;реальных приёмах</li></ul></div>
+<div class="a" style="--d:7;--dc:#ffd27a"><div class="dot"></div><p style="color:#ffd27a">Потом <span class="tag">на&nbsp;деньги раунда</span></p><h3>Запуск продаж и&nbsp;партнёры</h3><ul class="sub"><li>партнёры и&nbsp;маркетинг</li><li>партия колонок дешевле</li></ul></div>
 </div>
 </section>
 
@@ -487,7 +497,7 @@ works:{say:'Это уже работает: колонка говорит на �
   ask:[['Есть платящие клиенты?','[уточнить]']]},
 model:{say:'Зарабатываем на подписке: колонка до 100 долларов плюс подписка от 990 сомов в месяц, в зависимости от задачи.',
   ask:[['Какая юнит-экономика?','[уточнить: себестоимость колонки, расходы на сервер и ИИ на клиента в месяц, маржа]']]},
-plan:{say:'Сейчас колонка работает. Дальше — пилот в клинике. Потом — запуск продаж и партнёры.',
+plan:{say:'Сейчас колонка работает: кыргызский и русский, три кейса. Дальше — пилот в клинике: черновик анамнеза на реальных приёмах. Потом — запуск продаж и партнёры: на это и пойдут деньги раунда.',
   ask:[['Какие сроки?','[уточнить]']]},
 ask:{say:'Мы ищем партнёра, который приведёт клиентов: 20 000 долларов за 10% компании. Деньги — на запуск продаж, маркетинг и большую партию колонок по цене ниже.',
   ask:[['Какая оценка?','20 000 долларов за 10% — это оценка 200 000 долларов после инвестиций.'],['На сколько хватит денег?','[уточнить]']]},
@@ -689,7 +699,7 @@ function scene3d(){
     inside:{k:[0,-.28,1.2,-.6,0],inside:1,mode:'full',s:[-.28,.1,.04,.3]},
     works:{sc:TE},
     model:{s:[-3.7,.14,.1,.6]},
-    plan:{s:[0,.001,.0,.6]},
+    plan:{s:[1.07,.001,.0,.6]}, // линия струн проходит через точки плана (y 400 px)
     ask:{k:[.7,-.35,1.3,-.6,-.2],mode:'breath',w:{k:[.6,-.1,2.1,-.6,-.2]}},
     final:{k:[0,-2.15,1.4,-.92,0],s:[-1.6,.28,.16,.9],mode:'spin'}
   };
