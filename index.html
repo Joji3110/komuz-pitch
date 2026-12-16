@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Комуз — питч</title>
+<title>Комуз — питч 32:9</title>
 <meta name="description" content="Комуз — голосовая колонка под вашу задачу. Питч для инвесторов.">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -16,7 +16,7 @@ body{font-family:'Wix Madefor Display','Segoe UI',system-ui,sans-serif;color:var
 button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 button:focus-visible{outline:3px solid var(--te);outline-offset:3px}
 
-/* Сцена: высота 1080, ширина от 1920 (16:9) до 3840 (32:9) — считает fit(). .wide — широкий экран */
+/* Сцена всегда 3840×1080 (32:9), на более узком экране — поля сверху и снизу. .wide — раскладка под 32:9 */
 #stage{--h:112px;--h3:84px;--t:54px;--s:32px;position:absolute;left:0;top:0;width:1920px;height:1080px;transform-origin:0 0;overflow:hidden;background:radial-gradient(70% 90% at 50% 45%,#fff 0,var(--bg) 78%)}
 #stage.wide{--h:158px;--h3:118px;--t:80px;--s:40px}
 .tint{position:absolute;inset:0;opacity:0;transition:opacity 1.2s}
@@ -371,7 +371,7 @@ let W=1920,S=1,cur=-1,job=0,G=null;
 
 function fit(){
   const w=innerWidth,h=innerHeight;
-  W=Math.round(Math.min(3840,Math.max(1920,1080*w/h)));S=Math.min(w/W,h/1080);
+  W=3840;S=Math.min(w/W,h/1080);
   stage.style.width=W+'px';
   stage.style.transform=`translate(${(w-W*S)/2}px,${(h-1080*S)/2}px) scale(${S})`;
   stage.classList.toggle('wide',W>2600);
