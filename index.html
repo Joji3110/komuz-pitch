@@ -351,7 +351,7 @@ td{width:19%;font-size:120px}
 <p class="abs l a big" style="top:90px">Ищем партнёра, который приведёт клиентов</p>
 <span class="abs l n ap a" style="top:260px;--d:2">$20&nbsp;000</span>
 <p class="abs l a big" style="top:690px;--d:3"><b class="te">за&nbsp;10% компании</b></p>
-<p class="abs l a ink" style="top:835px;width:62%;font-size:calc(var(--t)*.88);--d:5">Отдел продаж, маркетинг и&nbsp;большая партия колонок по&nbsp;цене ниже</p>
+<p class="abs l a ink" style="top:835px;width:62%;font-size:calc(var(--t)*.88);--d:5">Запуск продаж, маркетинг и&nbsp;большая партия колонок по&nbsp;цене ниже</p>
 </section>
 
 <section class="sl" data-s="final">
@@ -494,7 +494,7 @@ function scene3d(){
     box(snd,M(0x23408f,.5),1.0,1.0,.05,0,0,0);box(snd,chip,.46,.46,.07,0,.04,.06);
     for(let i=0;i<8;i++)for(const s of[-1,1]){box(snd,gold,.03,.07,.03,-.2+i*.057,.04+s*.29,.04);box(snd,gold,.07,.03,.03,s*.27,-.16+i*.057,.04)}
     box(mic,pcbM,1.5,.3,.05,0,0,0);for(const x of[-.6,.6]){cyl(mic,gold,.12,.12,.08,.05,x);cyl(mic,chip,.035,.035,.1,.05,x)}box(mic,chip,.2,.14,.05,0,0,.05);
-    cyl(led,dark,.74,.74,.02,0);
+    cyl(led,dark,.68,.68,.02,0);
     const L=[...Array(12)].map((_,i)=>{const a=i/12*PI*2,g=new T.Group();g.position.set(Math.sin(a)*.62,Math.cos(a)*.62,.017);
       const m=new T.Mesh(new T.PlaneGeometry(.2,.07),flat(0xffffff));m.rotation.z=-a;const s=glow(.46,.4);s.material.depthTest=false;s.position.z=.05;g.add(m,s);led.add(g);return{m,s}});
     return{list:[spk,main,snd,mic,led],L};
@@ -502,7 +502,7 @@ function scene3d(){
 
   // Комуз: задняя крышка, внутренности, корпус с отверстием, крутилка с кнопкой
   const puck=new T.Group(),body=new T.Group();puck.add(body);sc.add(puck);
-  const KG=guts([-.2,-.08,0,.1,.318]),leds=KG.L;
+  const KG=guts([-.2,-.08,0,.1,.25]),leds=KG.L;
   const case_=(depth,z,hole)=>{const a=1.05,r=.5; // точки дуг без повторов, иначе фаска ломается в углу
     const s=new T.Shape([[1,-1],[1,1],[-1,1],[-1,-1]].flatMap(([x,y],c)=>[...Array(25)].map((_,k)=>{const f=(c-1+k/24)*PI/2;return new T.Vector2(x*(a-r)+Math.cos(f)*r,y*(a-r)+Math.sin(f)*r)})));
     if(hole)s.holes.push(new T.Path([...Array(64)].map((_,i)=>new T.Vector2(Math.cos(-i/32*PI)*.94,Math.sin(-i/32*PI)*.94))));
@@ -513,7 +513,7 @@ function scene3d(){
   front.add(case_(.28,-.17,true));box(front,M(0xff8a3c,.4),.05,.3,.13,-1.17,.25,-.02);
   for(const x of[-.82,.82]){const h=new T.Mesh(new T.CircleGeometry(.03,16),flat(0x0b1114));h.position.set(x,.82,.236);front.add(h)}
   for(let i=-5;i<=5;i++)box(front,dark,.035,.03,.2,i*.085,-1.165,-.06);
-  cyl(dial,dark,.95,.95,.02,.235);cyl(dial,white,.92,.92,.1,.27);cyl(dial,white,.5,.5,.05,.33);cyl(dial,M(0xe2dbcf,.5),.32,.32,.02,.357);
+  cyl(dial,dark,.95,.95,.02,.225);cyl(dial,white,.92,.92,.02,.24);cyl(dial,white,.56,.56,.02,.265);cyl(dial,M(0xe2dbcf,.5),.32,.32,.02,.277);
   const K8=[back,...KG.list,front,dial],Kshell=[back,front,dial];K8.forEach(p=>body.add(p));
   const halo=glow(7,.3);halo.position.z=-1.2;puck.add(halo);
 
