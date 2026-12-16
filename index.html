@@ -101,7 +101,7 @@ svg.i{width:.86em;height:.86em;fill:none;stroke-width:6;stroke-linecap:round;str
 .day{left:6%;right:6%;display:flex;gap:16px}
 .day>div{min-width:0}
 .day i{display:block;height:70px;border-radius:14px;margin-bottom:44px;transform:scaleX(0);transform-origin:0 0}
-.on .day .kon i{transform:none;transition:transform 1.4s var(--e) .3s}
+.on .day i{transform:none;transition:transform 1.4s var(--e) .3s}
 .day p{margin-top:20px;color:var(--ink)}
 
 /* приём: слева разговор, справа документ */
@@ -164,8 +164,7 @@ svg.i{width:.86em;height:.86em;fill:none;stroke-width:6;stroke-linecap:round;str
 [data-k]{transition:opacity .45s,transform .45s}
 [data-k]:not(.kon){opacity:0;transform:translateY(34px)}
 .kon{opacity:1;transform:none;transition:opacity .8s var(--e),transform .8s var(--e)}
-.prog:not(.kon){transform:scaleX(0)}
-.on .prog.kon{transform:none;transition:opacity .3s,transform 1.6s var(--e) .2s}
+.on .prog{transform:none;transition:opacity .3s,transform 1.6s var(--e) .2s}
 #black{position:fixed;inset:0;z-index:20;background:#000;opacity:0;pointer-events:none;transition:opacity .4s}
 #black.show{opacity:1}
 
@@ -236,15 +235,15 @@ svg.i{width:.86em;height:.86em;fill:none;stroke-width:6;stroke-linecap:round;str
 <div class="abs c a" style="top:84px"><span class="n">1 млн</span></div>
 <p class="abs c a big" style="top:430px;--d:1">умных колонок купили в&nbsp;России за&nbsp;первый квартал</p>
 <p class="abs c a src" style="top:580px;--d:2">М.Видео, I&nbsp;квартал 2026</p>
-<p class="abs c big te" data-k="1" style="top:660px;text-shadow:0 0 40px #061216">Миллион одинаковых. Комуз&nbsp;— свой.</p>
+<p class="abs c big te" style="top:660px;text-shadow:0 0 40px #061216">Миллион одинаковых. Комуз&nbsp;— свой.</p>
 </section>
 
 <section class="sl" data-s="cant">
 <h2 class="abs l a glitch" data-text="Алису нельзя кастомизировать" style="top:70px;width:70%">Алису нельзя кастомизировать</h2>
 <ul class="abs rows cant" style="top:330px">
-<li data-k="1"><svg class="i x"><use href="#no"/></svg><h3>Имя</h3><p>только «Алиса» или «Яндекс»</p></li>
-<li data-k="2"><svg class="i x"><use href="#no"/></svg><h3>Логика</h3><p>только по&nbsp;правилам Яндекса</p></li>
-<li data-k="3"><svg class="i x"><use href="#no"/></svg><h3>Язык</h3><p>кыргызского нет</p></li>
+<li><svg class="i x"><use href="#no"/></svg><h3>Имя</h3><p>только «Алиса» или «Яндекс»</p></li>
+<li><svg class="i x"><use href="#no"/></svg><h3>Логика</h3><p>только по&nbsp;правилам Яндекса</p></li>
+<li><svg class="i x"><use href="#no"/></svg><h3>Язык</h3><p>кыргызского нет</p></li>
 </ul>
 </section>
 
@@ -306,11 +305,11 @@ svg.i{width:.86em;height:.86em;fill:none;stroke-width:6;stroke-linecap:round;str
 <section class="sl" data-s="doctor">
 <h2 class="abs l a" style="top:96px;width:88%">Почти полдня врача уходит на&nbsp;бумаги</h2>
 <div class="abs day" style="top:390px">
-<div data-k="1" style="flex:49.2"><i style="background:var(--red)"></i><span class="n red"><span data-n="49">49</span><small>%</small></span><p>компьютер и&nbsp;бумаги</p></div>
-<div data-k="2" style="flex:27"><i style="background:var(--ink)"></i><span class="n"><span data-n="27">27</span><small>%</small></span><p>пациент</p></div>
-<div data-k="2" style="flex:23.8"><i style="background:#2b4a50"></i><span class="n" style="visibility:hidden">0</span><p style="color:var(--mut)">остальное</p></div>
+<div style="flex:49.2"><i style="background:var(--red)"></i><span class="n red"><span data-n="49">49</span><small>%</small></span><p>компьютер и&nbsp;бумаги</p></div>
+<div style="flex:27"><i style="background:var(--ink)"></i><span class="n"><span data-n="27">27</span><small>%</small></span><p>пациент</p></div>
+<div style="flex:23.8"><i style="background:#2b4a50"></i><span class="n" style="visibility:hidden">0</span><p style="color:var(--mut)">остальное</p></div>
 </div>
-<p class="abs l src" data-k="1" style="top:1000px">Annals of Internal Medicine, 2016, США, 57 врачей</p>
+<p class="abs l src" style="top:1000px">Annals of Internal Medicine, 2016, США, 57 врачей</p>
 </section>
 
 <section class="sl" data-s="clinic">
@@ -367,9 +366,9 @@ svg.i{width:.86em;height:.86em;fill:none;stroke-width:6;stroke-linecap:round;str
 <p class="a" style="--d:2"><svg class="i v"><use href="#ok"/></svg>&nbsp; Любая кастомизация под задачи бизнеса</p>
 </div>
 <div class="abs cases" style="top:500px">
-<div data-k="1" style="--cc:#57e6d3"><b>Кейс 1</b><h3>Приём врача</h3><p>роли и&nbsp;черновик анамнеза</p></div>
-<div data-k="2" style="--cc:#8fb4ff"><b>Кейс 2</b><h3>Речевая аналитика</h3><p>кто что сказал, итоги дня</p></div>
-<div data-k="3" style="--cc:#ff8fa8"><b>Кейс 3</b><h3>Умный официант</h3><p>заказ сразу в&nbsp;Telegram</p></div>
+<div style="--cc:#57e6d3"><b>Кейс 1</b><h3>Приём врача</h3><p>роли и&nbsp;черновик анамнеза</p></div>
+<div style="--cc:#8fb4ff"><b>Кейс 2</b><h3>Речевая аналитика</h3><p>кто что сказал, итоги дня</p></div>
+<div style="--cc:#ff8fa8"><b>Кейс 3</b><h3>Умный официант</h3><p>заказ сразу в&nbsp;Telegram</p></div>
 </div>
 </section>
 
@@ -384,19 +383,19 @@ svg.i{width:.86em;height:.86em;fill:none;stroke-width:6;stroke-linecap:round;str
 
 <section class="sl" data-s="plan">
 <h2 class="abs l a" style="top:110px">План</h2>
-<div class="abs prog" data-k="2" style="top:396px"></div>
+<div class="abs prog" style="top:396px"></div>
 <div class="abs three" style="top:370px">
-<div data-k="1" style="--dc:#57e6d3"><div class="dot full"></div><p class="te">Сейчас</p><h3>Колонка работает</h3><ul class="sub"><li>кыргызский и&nbsp;русский</li><li>3&nbsp;кейса: врач, аналитика, официант</li></ul></div>
-<div data-k="2" style="--dc:#ffab6b"><div class="dot"></div><p class="ap">Дальше</p><h3>Пилот в&nbsp;клинике</h3><ul class="sub"><li>анамнез на&nbsp;реальных приёмах</li></ul></div>
-<div data-k="3" style="--dc:#ffd27a"><div class="dot"></div><p style="color:#ffd27a">Потом <span class="tag">на&nbsp;деньги раунда</span></p><h3>Запуск продаж и&nbsp;партнёры</h3><ul class="sub"><li>партнёры и&nbsp;маркетинг</li><li>партия колонок дешевле</li></ul></div>
+<div style="--dc:#57e6d3"><div class="dot full"></div><p class="te">Сейчас</p><h3>Колонка работает</h3><ul class="sub"><li>кыргызский и&nbsp;русский</li><li>3&nbsp;кейса: врач, аналитика, официант</li></ul></div>
+<div style="--dc:#ffab6b"><div class="dot"></div><p class="ap">Дальше</p><h3>Пилот в&nbsp;клинике</h3><ul class="sub"><li>анамнез на&nbsp;реальных приёмах</li></ul></div>
+<div style="--dc:#ffd27a"><div class="dot"></div><p style="color:#ffd27a">Потом <span class="tag">на&nbsp;деньги раунда</span></p><h3>Запуск продаж и&nbsp;партнёры</h3><ul class="sub"><li>партнёры и&nbsp;маркетинг</li><li>партия колонок дешевле</li></ul></div>
 </div>
 </section>
 
 <section class="sl" data-s="ask">
 <p class="abs l a big" style="top:90px">Ищем партнёра, который приведёт клиентов</p>
-<span class="abs l n ap shine" data-k="1" style="top:260px">$<span data-n="20000">20&nbsp;000</span></span>
-<p class="abs l big" data-k="2" style="top:690px"><b class="te">за&nbsp;10% компании</b></p>
-<p class="abs l ink" data-k="3" style="top:835px;width:62%;font-size:calc(var(--t)*.88)">Запуск продаж, маркетинг и&nbsp;большая партия колонок по&nbsp;цене ниже</p>
+<span class="abs l n ap shine" style="top:260px">$<span data-n="20000">20&nbsp;000</span></span>
+<p class="abs l big" style="top:690px"><b class="te">за&nbsp;10% компании</b></p>
+<p class="abs l ink" style="top:835px;width:62%;font-size:calc(var(--t)*.88)">Запуск продаж, маркетинг и&nbsp;большая партия колонок по&nbsp;цене ниже</p>
 </section>
 
 <section class="sl" data-s="final">
@@ -481,9 +480,9 @@ const NOTES={
 cover:{say:'Здравствуйте! Да, я на костылях, нога сломана. Но не переживайте: я на костылях, а проект у нас не костыльный. Меня зовут Залкар, а это Комуз — умная колонка, которую можно настроить под любую задачу.',
   ask:[['Кто вы?','[уточнить: команда, роли, опыт]']]},
 hook:{say:'Вопрос к залу: у кого дома есть Алиса? Поднимите руку. (пауза 2–3 секунды) Вот, почти у всех.'},
-million:{say:['И так везде. Только за первый квартал этого года в России купили миллион таких колонок. То есть люди уже привыкли разговаривать с колонкой.','Но все они одинаковые. А Комуз — свой.'],
+million:{say:'И так везде. Только за первый квартал этого года в России купили миллион таких колонок. То есть люди уже привыкли разговаривать с колонкой. Но все они одинаковые. А Комуз — свой.',
   ask:[['А в Кыргызстане?','[уточнить: данные по рынку Кыргызстана]']]},
-cant:{say:['Но Алису под себя не переделаешь.','Имя не поменяешь — только Алиса или Яндекс.','Делает только то, что разрешил Яндекс.','И по-кыргызски она вообще не понимает.'],
+cant:{say:'Но Алису под себя не переделаешь. Имя не поменяешь — только Алиса или Яндекс. Делает только то, что разрешил Яндекс. И по-кыргызски она вообще не понимает.',
   ask:[['У Алисы же есть навыки?','Навыки живут внутри Яндекса: имя, голос и язык всё равно их. А бизнесу нужна колонка полностью под себя.']]},
 quote:{say:'И это не только мы говорим. Ещё в 2023 году глава кабмина сказал: Алиса и Siri по-кыргызски не говорят. Казахский есть, узбекский есть, а кыргызского нет.',
   ask:[['Откуда цитата?','Акылбек Жапаров, 2023. [уточнить: ссылка на источник]']]},
@@ -494,7 +493,7 @@ can:{say:'Что можно настроить? Да почти всё. Имя, 
 jobs:{say:'И одна колонка может делать разную работу. Дома включает музыку и будит. В клинике слушает приём и пишет анамнез. Для персонала разбирает разговоры с клиентами. В ресторане принимает заказы. И это только начало.'},
 chat:{say:'Лучше один раз послушать. (звук идёт сам; M — выключить) Вот так Комуз говорит по-кыргызски.',
   ask:[['Это настоящий голос колонки?','[уточнить]']]},
-doctor:{say:['Теперь про врачей.','Смотрите: врач почти полдня не лечит, а пишет. Сорок девять процентов времени — компьютер и бумажки.','А на самого пациента — всего двадцать семь процентов. Это не мы придумали, это американские исследователи посчитали.'],
+doctor:{say:'Теперь про врачей. Смотрите: врач почти полдня не лечит, а пишет. Сорок девять процентов времени — компьютер и бумажки. А на самого пациента — всего двадцать семь процентов. Это не мы придумали, это американские исследователи посчитали.',
   ask:[['А у нас так же?','[уточнить: данные по Кыргызстану, если есть]']]},
 clinic:{say:'А с Комузом врач просто говорит с пациентом. Колонка всё слышит — хоть по-кыргызски, хоть по-русски — и сама пишет черновик анамнеза. Ещё и подскажет, если врач что-то забыл спросить. Например, про аллергию.',
   ask:[['Кто отвечает за ошибку?','Это только черновик. Врач его проверяет и сам подтверждает.'],['Где хранятся данные пациентов?','[уточнить: где сервер, шифрование, согласие пациента]']]},
@@ -503,13 +502,13 @@ rules:{say:'Кстати, интересно. Яндекс перебрал ок
   ask:[['Откуда тысяча имён?','Яндекс на vc.ru, 2017. [сверить цифру со статьёй]']]},
 inside:{say:'Внутри всё серьёзно: динамик, два микрофона, шумоподавление, Wi-Fi, двенадцать лампочек. И есть отдельный переключатель, чтобы выключить микрофон, — это для тех, кто боится, что колонка подслушивает.',
   ask:[['Можно выключить микрофон?','Да, отдельным переключателем на корпусе.'],['Это ваше железо?','[уточнить: что говорим про платформу и производство]']]},
-works:{say:['И главное — это всё уже работает. Не на слайдах, а по-настоящему. И на кыргызском, и на русском.','Первое — приём у врача: колонка понимает, где врач, где пациент, и пишет черновик анамнеза.','Второе — разбор разговоров: кто что сказал, итоги за день.','Третье — умный официант: заказ сразу прилетает в Telegram. Так что повторю: проект не костыльный.'],
+works:{say:'И главное — это всё уже работает. Не на слайдах, а по-настоящему. И на кыргызском, и на русском. Первое — приём у врача: колонка понимает, где врач, где пациент, и пишет черновик анамнеза. Второе — разбор разговоров: кто что сказал, итоги за день. Третье — умный официант: заказ сразу прилетает в Telegram. Так что повторю: проект не костыльный.',
   ask:[['Есть платящие клиенты?','[уточнить]']]},
 model:{say:'Как зарабатываем? Колонка — до ста долларов. Плюс подписка — от девятисот девяноста сомов в месяц, смотря какая задача.',
   ask:[['Какая юнит-экономика?','[уточнить: сколько стоит сделать колонку, сколько в месяц уходит на сервер и ИИ на одного клиента, сколько остаётся]']]},
-plan:{say:['Что дальше?','Сейчас колонка уже работает: два языка, три кейса.','Дальше — пилот в клинике, на настоящих приёмах.','Потом — запуск продаж и партнёры. И вот здесь нам нужны вы.'],
+plan:{say:'Что дальше? Сейчас колонка уже работает: два языка, три кейса. Дальше — пилот в клинике, на настоящих приёмах. Потом — запуск продаж и партнёры. И вот здесь нам нужны вы.',
   ask:[['Какие сроки?','[уточнить]']]},
-ask:{say:['Мы ищем партнёра, который поможет найти клиентов.','Нам нужно двадцать тысяч долларов…','…за десять процентов компании.','На эти деньги — запуск продаж, реклама и большая партия колонок. Чем больше партия, тем дешевле каждая колонка.'],
+ask:{say:'Мы ищем партнёра, который поможет найти клиентов. Нам нужно двадцать тысяч долларов за десять процентов компании. На эти деньги — запуск продаж, реклама и большая партия колонок. Чем больше партия, тем дешевле каждая колонка.',
   ask:[['Какая оценка?','Двадцать тысяч за десять процентов — значит, вся компания после инвестиций стоит двести тысяч долларов.'],['На сколько хватит денег?','[уточнить]']]},
 final:{say:'Алиса — для всех. А Комуз — под вашу задачу. Рахмат! Задавайте вопросы. Догнать меня сегодня несложно — я никуда не убегу.'}
 };
@@ -817,7 +816,7 @@ function scene3d(){
 
   function loop(){const t=(performance.now()-t0)/1000,dt=Math.min(.1,t-last);last=t;draw(t,1-Math.exp(-dt*3.4));requestAnimationFrame(loop)}
   size();if(!still)requestAnimationFrame(loop);
-  return{to,size,step:k=>{g.one=+(id==='million'&&k>0);if(still)draw(last,1)}}
+  return{to,size,step:k=>{g.one=+(id==='million');if(still)draw(last,1)}}
 }
 </script>
 </body>
