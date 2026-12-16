@@ -9,23 +9,23 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Wix+Madefor+Display:wght@400..800&display=swap">
 <style>
-:root{color-scheme:light;--bg:#f3efe6;--ink:#10201f;--mut:#4d5f60;--line:#e2dccf;--ap:#d9651c;--te:#0b8a7c;--red:#dc3f30;--vi:#7452e8;--e:cubic-bezier(.2,.7,.1,1)}
+:root{color-scheme:dark;--bg:#061216;--ink:#f4f1ea;--mut:#b9c8ca;--line:#23424a;--ap:#ffab6b;--te:#57e6d3;--red:#ff6a5a;--vi:#b79dff;--e:cubic-bezier(.2,.7,.1,1)}
 *{box-sizing:border-box;margin:0;padding:0}
-html,body{height:100%;background:var(--bg);overflow:hidden}
+html,body{height:100%;background:#000;overflow:hidden}
 body{font-family:'Wix Madefor Display','Segoe UI',system-ui,sans-serif;color:var(--ink);-webkit-font-smoothing:antialiased}
 button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 button:focus-visible{outline:3px solid var(--te);outline-offset:3px}
 
 /* Сцена всегда 3840×1080 (32:9), на более узком экране — поля сверху и снизу. .wide — раскладка под 32:9 */
-#stage{--h:112px;--h3:84px;--t:54px;--s:32px;position:absolute;left:0;top:0;width:1920px;height:1080px;transform-origin:0 0;overflow:hidden;background:radial-gradient(70% 90% at 50% 45%,#fff 0,var(--bg) 78%)}
+#stage{--h:112px;--h3:84px;--t:54px;--s:32px;position:absolute;left:0;top:0;width:1920px;height:1080px;transform-origin:0 0;overflow:hidden;background:radial-gradient(70% 90% at 50% 45%,#0d2a31 0,var(--bg) 75%)}
 #stage.wide{--h:158px;--h3:118px;--t:80px;--s:40px}
 .tint{position:absolute;inset:0;opacity:0;transition:opacity 1.2s}
-.t-red{background:radial-gradient(60% 90% at 78% 50%,rgba(220,63,48,.10),transparent 75%)}
-.t-teal{background:radial-gradient(60% 90% at 78% 50%,rgba(11,138,124,.09),transparent 75%)}
-.t-warm{background:radial-gradient(60% 80% at 50% 80%,rgba(255,171,107,.20),transparent 75%)}
+.t-red{background:radial-gradient(60% 90% at 78% 50%,rgba(190,40,40,.34),transparent 75%)}
+.t-teal{background:radial-gradient(60% 90% at 78% 50%,rgba(40,180,165,.30),transparent 75%)}
+.t-warm{background:radial-gradient(60% 80% at 50% 80%,rgba(230,120,50,.26),transparent 75%)}
 [data-tint=red] .t-red,[data-tint=teal] .t-teal,[data-tint=warm] .t-warm{opacity:1}
 #gl{position:absolute;inset:0;width:100%;height:100%}
-.vig{position:absolute;inset:0;background:radial-gradient(120% 115% at 50% 50%,transparent 62%,rgba(16,32,31,.07));pointer-events:none}
+.vig{position:absolute;inset:0;background:radial-gradient(120% 115% at 50% 50%,transparent 60%,rgba(0,0,0,.5));pointer-events:none}
 .brand{position:absolute;right:3%;top:40px;display:flex;gap:16px;align-items:center;font-size:34px;font-weight:700;z-index:3;transition:opacity .5s}
 .brand svg{width:46px;height:46px}
 .cv{display:flex;justify-content:center;align-items:center;gap:.12em}.cv svg{width:.78em;height:.78em;flex:none}
@@ -44,7 +44,7 @@ h2{font-size:var(--h);line-height:1.04;font-weight:750;letter-spacing:-.035em;te
 h3{font-size:var(--h3);line-height:1.04;font-weight:750;letter-spacing:-.025em}
 p{font-size:var(--t);line-height:1.22;color:var(--mut);text-wrap:balance;font-weight:500}
 .big{font-size:calc(var(--t)*1.3);color:var(--ink)}
-.src{font-size:var(--s);color:#6b7a7b;font-weight:400}
+.src{font-size:var(--s);color:#8ea3a7;font-weight:400}
 .n{font-size:330px;line-height:.9;font-weight:800;letter-spacing:-.055em;font-variant-numeric:tabular-nums;white-space:nowrap}
 .n small{font-size:.4em;font-weight:700;letter-spacing:-.02em}
 .wide .n{font-size:400px}
@@ -80,7 +80,7 @@ svg.i{width:.86em;height:.86em;fill:none;stroke-width:6;stroke-linecap:round;str
 .grid p{margin-top:10px}
 
 .jobs li{--c:430px;--r:184px;opacity:.72;transition:opacity .5s,border-color .5s}
-.wide .jobs{width:67%}.wide .jobs li{--c:590px;--r:190px}
+.wide .jobs{width:67%}.wide .jobs li{--c:590px;--r:150px}
 .jobs h3{transition:color .5s}
 .jobs .cur{opacity:1;border-color:var(--jc)}
 .jobs .cur h3{color:var(--jc)}
@@ -93,9 +93,9 @@ svg.i{width:.86em;height:.86em;fill:none;stroke-width:6;stroke-linecap:round;str
 .b span{display:block;font-size:36px;font-weight:500;margin-top:8px}
 .wide .b{font-size:80px;padding:26px 60px 32px}
 .wide .b span{font-size:46px}
-.me{align-self:flex-end;background:#10201f;color:#fff;border-bottom-right-radius:10px}
-.me span{color:#b9c8ca}
-.it{align-self:flex-start;background:#12505a;color:#fff;border-bottom-left-radius:10px}
+.me{align-self:flex-end;background:#f4f1ea;color:#10201f;border-bottom-right-radius:10px}
+.me span{color:#4d5f60}
+.it{align-self:flex-start;background:#12505a;border-bottom-left-radius:10px}
 .it span{color:#b6dedb}
 
 .day{left:6%;right:6%;display:flex;gap:16px}
@@ -108,12 +108,12 @@ svg.i{width:.86em;height:.86em;fill:none;stroke-width:6;stroke-linecap:round;str
 .talk,.doc{top:330px;bottom:64px;width:43.5%}
 .wide .talk,.wide .doc{top:280px;width:39%}
 .talk{left:5%;display:flex;flex-direction:column;justify-content:space-between}
-.talk p{padding:20px 34px;border-radius:30px;background:#12505a;color:#fff;font-size:46px;align-self:flex-end;border-bottom-right-radius:8px}
-.talk p.dr{background:#efe9dd;color:var(--ink);align-self:flex-start;border-radius:30px 30px 30px 8px}
-.talk small{display:block;font-size:30px;color:#b9520f;font-weight:700}
-.talk p:not(.dr) small{color:#7fe8dc}
+.talk p{padding:20px 34px;border-radius:30px;background:#12505a;color:var(--ink);font-size:46px;align-self:flex-end;border-bottom-right-radius:8px}
+.talk p.dr{background:#1b333a;align-self:flex-start;border-radius:30px 30px 30px 8px}
+.talk small{display:block;font-size:30px;color:var(--ap);font-weight:700}
+.talk p:not(.dr) small{color:var(--te)}
 .wide .talk p{font-size:66px;padding:18px 48px}.wide .talk small{font-size:38px}
-.doc{right:5%;background:#f7f4ec;color:#17211f;border-radius:10px;padding:40px 54px;border:2px solid #e2dccd;box-shadow:0 30px 80px rgba(16,32,31,.14);background-image:linear-gradient(135deg,transparent calc(100% - 60px),#d9d3c3 calc(100% - 60px));display:flex;flex-direction:column;justify-content:space-between}
+.doc{right:5%;background:#f7f4ec;color:#17211f;border-radius:10px;padding:40px 54px;box-shadow:0 40px 120px rgba(0,0,0,.55);background-image:linear-gradient(135deg,transparent calc(100% - 60px),#d9d3c3 calc(100% - 60px));display:flex;flex-direction:column;justify-content:space-between}
 .doc header{display:flex;justify-content:space-between;align-items:center;border-bottom:5px solid #17211f;padding-bottom:18px;font-size:64px;font-weight:800;letter-spacing:-.02em}
 .doc header span{font-size:32px;font-weight:700;letter-spacing:0;color:#b4462f;border:4px solid #b4462f;border-radius:10px;padding:4px 18px;transform:rotate(-4deg)}
 .doc dl{display:grid;grid-template-columns:auto 1fr;gap:18px 34px;font-size:46px;line-height:1.14}
@@ -155,7 +155,7 @@ td{width:19%;font-size:120px}
 .price p{margin-top:34px}
 
 .three{left:6%;right:6%;display:grid;grid-template-columns:repeat(3,1fr);gap:4%}
-.dot{width:60px;height:60px;border-radius:50%;margin:0 0 56px;background:#fff;border:8px solid var(--dc);box-shadow:0 0 40px var(--dc)}
+.dot{width:60px;height:60px;border-radius:50%;margin:0 0 56px;background:var(--bg);border:8px solid var(--dc);box-shadow:0 0 60px var(--dc)}
 .dot.full{background:var(--dc)}
 .three h3{margin-top:14px;font-size:calc(var(--h3)*.94)}
 
@@ -165,7 +165,7 @@ td{width:19%;font-size:120px}
 .bar{position:absolute;left:0;bottom:0;height:8px;background:linear-gradient(90deg,var(--ap),var(--te));transition:width .8s var(--e);z-index:4}
 .ctl{position:fixed;right:2vw;bottom:calc(22px*var(--k));transform:scale(var(--k));display:flex;gap:10px;align-items:center;font-size:24px;color:var(--mut);z-index:5;transform-origin:100% 100%;opacity:.22;transition:opacity .3s}
 .ctl:hover,.ctl:focus-within{opacity:1}
-.ctl button{min-width:52px;height:52px;padding:0 18px;border:2px solid var(--line);border-radius:26px;background:rgba(255,255,255,.75)}
+.ctl button{min-width:52px;height:52px;padding:0 18px;border:2px solid var(--line);border-radius:26px;background:rgba(6,18,22,.6)}
 .ctl button[aria-pressed=true]{border-color:var(--te);color:var(--te)}
 #cnt{min-width:100px;text-align:center;font-variant-numeric:tabular-nums}
 @media (prefers-reduced-motion:reduce){.a,.on .a,.day i,.on .day i,.sl,.sl.on,.b{transition:none}}
@@ -241,10 +241,11 @@ td{width:19%;font-size:120px}
 <section class="sl" data-s="jobs">
 <h2 class="abs l a" style="top:64px;font-size:calc(var(--h)*.92)">Одна колонка, разная работа</h2>
 <ul class="abs rows jobs" style="top:256px">
-<li class="a" style="--jc:#d9651c;--d:1"><h3>Дом</h3><p>музыка, будильники, ответы</p></li>
-<li class="a" style="--jc:#0b8a7c;--d:2"><h3>Клиника</h3><p>слушает приём, пишет анамнез</p></li>
-<li class="a" style="--jc:#3767d6;--d:3"><h3>Персонал</h3><p>речевая аналитика обслуживания и&nbsp;продаж</p></li>
-<li class="a" style="--jc:#d63d63;--d:4"><h3>Ресторан</h3><p>принимает заказ, передаёт официанту</p></li>
+<li class="a" style="--jc:#ffab6b;--d:1"><h3>Дом</h3><p>музыка, будильники, ответы</p></li>
+<li class="a" style="--jc:#57e6d3;--d:2"><h3>Клиника</h3><p>слушает приём, пишет анамнез</p></li>
+<li class="a" style="--jc:#8fb4ff;--d:3"><h3>Персонал</h3><p>речевая аналитика обслуживания и&nbsp;продаж</p></li>
+<li class="a" style="--jc:#ff8fa8;--d:4"><h3>Ресторан</h3><p>принимает заказ, передаёт официанту</p></li>
+<li class="a" style="--d:5"><p style="grid-column:1/-1">…и&nbsp;многое другое</p></li>
 </ul>
 </section>
 
@@ -262,7 +263,7 @@ td{width:19%;font-size:120px}
 <div class="abs day" style="top:390px">
 <div class="a" style="flex:49.2;--d:1"><i style="background:var(--red)"></i><span class="n red">49<small>%</small></span><p>компьютер и&nbsp;бумаги</p></div>
 <div class="a" style="flex:27;--d:3"><i style="background:var(--ink)"></i><span class="n">27<small>%</small></span><p>пациент</p></div>
-<div class="a" style="flex:23.8;--d:4"><i style="background:#d6d0c3"></i><span class="n" style="visibility:hidden">0</span><p style="color:var(--mut)">остальное</p></div>
+<div class="a" style="flex:23.8;--d:4"><i style="background:#2b4a50"></i><span class="n" style="visibility:hidden">0</span><p style="color:var(--mut)">остальное</p></div>
 </div>
 <p class="abs l a src" style="top:1000px;--d:5">Annals of Internal Medicine, 2016, США, 57 врачей</p>
 </section>
@@ -323,9 +324,9 @@ td{width:19%;font-size:120px}
 <p class="a" style="--d:2"><svg class="i v"><use href="#ok"/></svg>&nbsp; Любая кастомизация под задачи бизнеса</p>
 </div>
 <div class="abs cases" style="top:500px">
-<div class="a" style="--cc:#0b8a7c;--d:4"><b>Кейс 1</b><h3>Приём врача</h3><p>роли и&nbsp;черновик анамнеза</p></div>
-<div class="a" style="--cc:#3767d6;--d:6"><b>Кейс 2</b><h3>Речевая аналитика</h3><p>кто что сказал, итоги дня</p></div>
-<div class="a" style="--cc:#d63d63;--d:8"><b>Кейс 3</b><h3>Умный официант</h3><p>заказ сразу в&nbsp;Telegram</p></div>
+<div class="a" style="--cc:#57e6d3;--d:4"><b>Кейс 1</b><h3>Приём врача</h3><p>роли и&nbsp;черновик анамнеза</p></div>
+<div class="a" style="--cc:#8fb4ff;--d:6"><b>Кейс 2</b><h3>Речевая аналитика</h3><p>кто что сказал, итоги дня</p></div>
+<div class="a" style="--cc:#ff8fa8;--d:8"><b>Кейс 3</b><h3>Умный официант</h3><p>заказ сразу в&nbsp;Telegram</p></div>
 </div>
 </section>
 
@@ -341,9 +342,9 @@ td{width:19%;font-size:120px}
 <section class="sl" data-s="plan">
 <h2 class="abs l a" style="top:110px">План</h2>
 <div class="abs three" style="top:510px">
-<div class="a" style="--d:1"><div class="dot full" style="--dc:#0b8a7c"></div><p class="te">Сейчас</p><h3>Колонка работает</h3></div>
-<div class="a" style="--d:4"><div class="dot" style="--dc:#f08a3c"></div><p class="ap">Дальше</p><h3>Пилот в&nbsp;клинике</h3></div>
-<div class="a" style="--d:7"><div class="dot" style="--dc:#e0a82e"></div><p style="color:#a87a0c">Потом</p><h3>Запуск продаж и&nbsp;партнёры</h3></div>
+<div class="a" style="--d:1"><div class="dot full" style="--dc:#57e6d3"></div><p class="te">Сейчас</p><h3>Колонка работает</h3></div>
+<div class="a" style="--d:4"><div class="dot" style="--dc:#ffab6b"></div><p class="ap">Дальше</p><h3>Пилот в&nbsp;клинике</h3></div>
+<div class="a" style="--d:7"><div class="dot" style="--dc:#ffd27a"></div><p style="color:#ffd27a">Потом</p><h3>Запуск продаж и&nbsp;партнёры</h3></div>
 </div>
 </section>
 
@@ -458,13 +459,13 @@ function scene3d(){
   const T=THREE,H=Math.tan(Math.PI/12)*14;            // половина высоты кадра в плоскости z=0
   const R=new T.WebGLRenderer({canvas:$('#gl'),alpha:true,antialias:true});
   R.outputEncoding=T.sRGBEncoding;R.toneMapping=T.ACESFilmicToneMapping;R.toneMappingExposure=1.05;
-  const sc=new T.Scene(),cam=new T.PerspectiveCamera(30,16/9,.1,90);cam.position.z=14;sc.fog=new T.Fog(0xf3efe6,17,52);
+  const sc=new T.Scene(),cam=new T.PerspectiveCamera(30,16/9,.1,90);cam.position.z=14;sc.fog=new T.Fog(0x061216,17,52);
   const C=h=>new T.Color(h).convertSRGBToLinear(),lerp=T.MathUtils.lerp,ez=x=>T.MathUtils.smoothstep(x,0,1),PI=Math.PI;
 
   // свет: отражения от двух «софтбоксов» и два направленных
   {const e=new T.Scene(),m=(c,k)=>new T.MeshBasicMaterial({color:new T.Color(c).multiplyScalar(k),side:T.DoubleSide});
    const add=(g,mt,x,y,z)=>{const o=new T.Mesh(g,mt);o.position.set(x,y,z);o.lookAt(0,0,0);e.add(o)};
-   e.add(new T.Mesh(new T.SphereGeometry(20,16,12),m(0x8d9896,1)));
+   e.add(new T.Mesh(new T.SphereGeometry(20,16,12),m(0x10272d,1)));
    add(new T.PlaneGeometry(9,5),m(0xfff1e0,5),-7,8,7);add(new T.PlaneGeometry(5,9),m(0x7fe8dc,2.4),11,1,2);
    const p=new T.PMREMGenerator(R);sc.environment=p.fromScene(e,.04).texture;p.dispose()}
   const key=new T.DirectionalLight(0xfff0dd,1.1);key.position.set(-5,8,8);sc.add(key);
@@ -472,8 +473,8 @@ function scene3d(){
 
   const tex=(w,h,f)=>{const c=document.createElement('canvas');c.width=w;c.height=h;f(c.getContext('2d'));const t=new T.CanvasTexture(c);t.encoding=T.sRGBEncoding;return t};
   const glowT=tex(128,128,g=>{const r=g.createRadialGradient(64,64,0,64,64,64);r.addColorStop(0,'rgba(255,255,255,1)');r.addColorStop(.25,'rgba(255,255,255,.42)');r.addColorStop(1,'rgba(255,255,255,0)');g.fillStyle=r;g.fillRect(0,0,128,128)});
-  // светлый фон: сложение цвета на белом пропадает, поэтому свечение — обычная прозрачность
-  const glowing=m=>Object.assign(m,{depthWrite:false,transparent:true});
+  // свечение прибавляет только цвет и не трогает альфу холста, иначе за ним чёрный фон
+  const glowing=(m,src=T.SrcAlphaFactor)=>Object.assign(m,{blending:T.CustomBlending,blendSrc:src,blendDst:T.OneFactor,blendSrcAlpha:T.ZeroFactor,blendDstAlpha:T.OneFactor,depthWrite:false,transparent:true});
   const glow=(s,o)=>{const p=new T.Sprite(glowing(new T.SpriteMaterial({map:glowT,opacity:o,fog:false})));p.scale.set(s,s,1);return p};
   const M=(c,r,o)=>new T.MeshStandardMaterial({color:C(c),roughness:r,metalness:0,...o});
   const flat=c=>new T.MeshBasicMaterial({color:c,toneMapped:false});
@@ -549,7 +550,7 @@ function scene3d(){
       float d=sin(x*6.+t*4.+i*2.1)*.5+sin(x*15.-t*7.+i)*.3+sin(x*31.+t*13.+i*4.)*.2;
       gl_Position=projectionMatrix*viewMatrix*vec4(x*w,y+d*amp*cos(x*1.5)+position.y*1.1,-1.4+i*.05,1.);}`,
     fragmentShader:`uniform vec3 col;uniform float al;varying float v,x;void main(){
-      float g=exp(-v*v*1100.)+exp(-abs(v)*16.)*.36;g*=smoothstep(1.,.6,abs(v));gl_FragColor=vec4(col,clamp(g*al,0.,1.));}`})));
+      float g=exp(-v*v*1100.)+exp(-abs(v)*16.)*.36;g*=smoothstep(1.,.6,abs(v));gl_FragColor=vec4(mix(col,vec3(1.),exp(-v*v*2600.)*.6)*g*al,1.);}`}),T.OneFactor));
     m.frustumCulled=false;sc.add(m);return m});
 
   // Пакеты прошивки: от Алисы отскакивают, в Комуз входят
@@ -560,11 +561,11 @@ function scene3d(){
   // Пыль
   const dN=260,dp=new Float32Array(dN*3);for(let i=0;i<dN;i++){dp[i*3]=(rnd(i)-.5)*34;dp[i*3+1]=(rnd(i+500)-.5)*11;dp[i*3+2]=-7+rnd(i+900)*10}
   const dg=new T.BufferGeometry();dg.setAttribute('position',new T.BufferAttribute(dp,3));
-  const dust=new T.Points(dg,glowing(new T.PointsMaterial({map:glowT,size:.09,opacity:.4,color:0x8fa9a5})));sc.add(dust);
+  const dust=new T.Points(dg,glowing(new T.PointsMaterial({map:glowT,size:.09,opacity:.45,color:0xbfe9e2})));sc.add(dust);
 
   /* Позы. k — Комуз [x, y, размер, наклон, поворот], a — Алиса [x, y, размер], x в долях полуширины кадра;
      s — струны [центр y, шаг, размах, яркость]; led — цвет и режим; pk: 1 — отскок, 2 — вход; w — поправки для 32:9. */
-  const AP=0xf08a3c,TE=0x14b8a6,off=[0,-6,.001,-.95,0],no=[1.4,0,.001],low=[-3.75,.12,.07,.4];
+  const AP=0xffa05c,TE=0x3fe6d0,off=[0,-6,.001,-.95,0],no=[1.4,0,.001],low=[-3.75,.12,.07,.4];
   const D={k:off,a:no,s:low,sc:AP,led:AP,mode:'breath',pk:0,cage:0,crowd:0,morph:0,inside:0};
   const P={
     cover:{s:[-1.1,.3,.16,.9]}, // Комуз на обложке не показываем: впервые появляется на position, перед разборкой
